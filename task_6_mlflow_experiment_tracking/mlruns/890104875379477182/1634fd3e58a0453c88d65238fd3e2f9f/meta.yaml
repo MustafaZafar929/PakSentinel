@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/musta/OneDrive/Desktop/PakSentinel/task_6_mlflow_experiment_tracking/mlruns/890104875379477182/1634fd3e58a0453c88d65238fd3e2f9f/artifacts
+end_time: 1777651355188
+entry_point_name: ''
+experiment_id: '890104875379477182'
+lifecycle_stage: active
+run_id: 1634fd3e58a0453c88d65238fd3e2f9f
+run_name: Config 2
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777651351203
+status: 3
+tags: []
+user_id: musta

@@ -1,0 +1,1 @@
+Feature space size for degree-2 on full TF-IDF: 50015001

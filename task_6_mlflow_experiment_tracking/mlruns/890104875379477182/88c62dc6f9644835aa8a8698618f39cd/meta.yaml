@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/musta/OneDrive/Desktop/PakSentinel/task_6_mlflow_experiment_tracking/mlruns/890104875379477182/88c62dc6f9644835aa8a8698618f39cd/artifacts
+end_time: 1777651607270
+entry_point_name: ''
+experiment_id: '890104875379477182'
+lifecycle_stage: active
+run_id: 88c62dc6f9644835aa8a8698618f39cd
+run_name: Best Logistic Regression
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777651548378
+status: 3
+tags: []
+user_id: musta

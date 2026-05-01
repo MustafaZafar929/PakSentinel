@@ -1,0 +1,47 @@
+{
+  "input_rows": 4998,
+  "stopword_report": {
+    "default_stopword_token_removal_rate": 0.3873,
+    "custom_stopword_token_removal_rate": 0.4037,
+    "f1_weighted_default_stopwords": 0.8351,
+    "f1_weighted_custom_stopwords": 0.8249,
+    "custom_modifications": {
+      "removed_from_stopwords_keep_for_semantics": [
+        "against",
+        "never",
+        "no",
+        "nor",
+        "not",
+        "over",
+        "under"
+      ],
+      "added_domain_stopwords": [
+        "also",
+        "breaking",
+        "could",
+        "image",
+        "new",
+        "news",
+        "one",
+        "report",
+        "reports",
+        "said",
+        "say",
+        "says",
+        "two",
+        "video",
+        "would"
+      ]
+    }
+  },
+  "word2vec_report": {
+    "status": "ok",
+    "f1_weighted_tfidf_only": 0.8345,
+    "f1_weighted_word2vec_only": 0.7696,
+    "f1_weighted_concat_tfidf_word2vec": 0.8146
+  },
+  "images_generated": [
+    "C:\\Users\\musta\\OneDrive\\Desktop\\PakSentinel\\task_3_nlp_processing_pipeline\\artifacts\\figures\\task3_bow_top30_terms_per_class.png",
+    "C:\\Users\\musta\\OneDrive\\Desktop\\PakSentinel\\task_3_nlp_processing_pipeline\\artifacts\\figures\\task3_word2vec_tsne.png"
+  ]
+}

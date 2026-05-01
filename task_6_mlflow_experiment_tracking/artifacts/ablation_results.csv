@@ -1,0 +1,7 @@
+Config,Stopword List,Normalization,Min Length,Max Features,F1-Weighted
+Config 1,default,stemming,1,5000,0.8328143377341173
+Config 2,custom,stemming,1,5000,0.821937952600334
+Config 3,custom,lemmatization,1,5000,0.8239759869263918
+Config 4,custom,lemmatization,3,5000,0.8241244304409893
+Config 5,custom,lemmatization,3,10000,0.8219743826874721
+Config 6,custom,stemming,3,10000,0.8208497173062163

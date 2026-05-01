@@ -1,0 +1,21 @@
+{
+  "combined_rows": 52127,
+  "final_rows": 4998,
+  "class_distribution_final": {
+    "real": 1666,
+    "fake": 1666,
+    "satire": 1666
+  },
+  "class_distribution_final_percent": {
+    "real": 33.33,
+    "fake": 33.33,
+    "satire": 33.33
+  },
+  "duplicate_rate_note": "Computed after text normalization and duplicate removal.",
+  "approx_duplicate_rate_percent": 10.2497,
+  "sources_used": [
+    "FAKENEWSNET",
+    "ISOT",
+    "LIAR"
+  ]
+}

@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/musta/OneDrive/Desktop/PakSentinel/task_6_mlflow_experiment_tracking/mlruns/890104875379477182/models/m-9a0d99d2ee6342ed89d011cddb7aab32/artifacts
+creation_timestamp: 1777651479169
+experiment_id: '890104875379477182'
+last_updated_timestamp: 1777651547885
+model_id: m-9a0d99d2ee6342ed89d011cddb7aab32
+model_type: null
+name: model
+source_run_id: e4deb75436844140ab86b7568ee7d0da
+status: 2
+status_message: null

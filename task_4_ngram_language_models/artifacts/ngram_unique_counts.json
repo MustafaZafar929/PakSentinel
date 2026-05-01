@@ -1,0 +1,8 @@
+{
+  "unique_1gram_real": 22697,
+  "unique_1gram_fake": 25678,
+  "unique_2gram_real": 228662,
+  "unique_2gram_fake": 241200,
+  "unique_3gram_real": 429650,
+  "unique_3gram_fake": 447867
+}

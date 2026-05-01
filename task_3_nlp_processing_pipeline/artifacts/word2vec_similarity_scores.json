@@ -1,0 +1,27 @@
+[
+  {
+    "pair": "fake-news",
+    "cbow_similarity": null,
+    "skipgram_similarity": null
+  },
+  {
+    "pair": "real-news",
+    "cbow_similarity": null,
+    "skipgram_similarity": null
+  },
+  {
+    "pair": "virus-covid",
+    "cbow_similarity": null,
+    "skipgram_similarity": null
+  },
+  {
+    "pair": "government-policy",
+    "cbow_similarity": 0.20296640694141388,
+    "skipgram_similarity": 0.13492344319820404
+  },
+  {
+    "pair": "election-vote",
+    "cbow_similarity": 0.5815140008926392,
+    "skipgram_similarity": 0.29875537753105164
+  }
+]

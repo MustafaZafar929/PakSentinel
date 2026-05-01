@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/musta/OneDrive/Desktop/PakSentinel/task_6_mlflow_experiment_tracking/mlruns/890104875379477182/e4deb75436844140ab86b7568ee7d0da/artifacts
+end_time: 1777651548075
+entry_point_name: ''
+experiment_id: '890104875379477182'
+lifecycle_stage: active
+run_id: e4deb75436844140ab86b7568ee7d0da
+run_name: Best Naive Bayes
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777651474907
+status: 3
+tags: []
+user_id: musta

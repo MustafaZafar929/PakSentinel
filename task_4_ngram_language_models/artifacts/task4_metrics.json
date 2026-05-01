@@ -1,0 +1,33 @@
+{
+  "test_size": 100,
+  "metrics": {
+    "1gram_metrics": {
+      "accuracy": 0.83,
+      "precision": 0.8367,
+      "recall": 0.82,
+      "f1": 0.8283
+    },
+    "2gram_metrics": {
+      "accuracy": 0.82,
+      "precision": 0.82,
+      "recall": 0.82,
+      "f1": 0.82
+    },
+    "3gram_metrics": {
+      "accuracy": 0.84,
+      "precision": 0.84,
+      "recall": 0.84,
+      "f1": 0.84
+    },
+    "naive_bayes_baseline_metrics": {
+      "accuracy": 0.85,
+      "precision": 0.8302,
+      "recall": 0.88,
+      "f1": 0.8544
+    }
+  },
+  "notes": {
+    "trigram_smoothing": "Kneser-Ney implemented from scratch in NGramLM._prob_trigram_kn",
+    "naive_bayes_compare": "Temporary sklearn baseline; replace with Task 5 scratch NB when ready."
+  }
+}

@@ -1,0 +1,4 @@
+method,vocab_size_after,processing_time_ms
+porter_stemmer,11428,3174.878
+snowball_stemmer,11241,1807.107
+wordnet_lemmatizer,14850,4916.113
